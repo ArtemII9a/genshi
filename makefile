@@ -1,5 +1,8 @@
+run:
+	./build/genshi.exe
+	
 build:
 	go build -v -o ./build/genshi.exe ./cmd/node
 
-run:
-	./build/genshi.exe
+clean:
+	rm -rf ./build
