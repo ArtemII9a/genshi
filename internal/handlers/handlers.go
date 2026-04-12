@@ -7,5 +7,5 @@ import (
 )
 
 func GetServerTime(w http.ResponseWriter, r *http.Request) {
-	json.NewEncoder(w).Encode(time.Now())
+	json.NewEncoder(w).Encode(time.Now().Format("2006-01-02 15:04:05.00000"))
 }
